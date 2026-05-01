@@ -1,0 +1,27 @@
+# Compiled binary
+*.exe
+
+# SQLite database file (contains runtime data)
+*.db
+*.db-shm
+*.db-wal
+
+# SQLite bundled tools (large binaries, not source)
+sqlite3.exe
+sqldiff.exe
+sqlite3_analyzer.exe
+sqlite3_rsync.exe
+
+# VS Code workspace settings
+.vscode/
+
+# Build artefacts
+*.o
+*.obj
+
+# Windows thumbnails
+Thumbs.db
+desktop.ini
+
+# PDF reports (not source code)
+*.pdf
